@@ -2,11 +2,11 @@
 
 Reviews the IT or any books slowly and steady.
 
-## Book list of 2026 (17 book)
+## Book list of 2026 (18 book)
 
 |Title|Duration|History|Title|Duration|History|
 |-----|--------|-------|-----|--------|-------|
-|  |  |  | [![Rapid Development: Taming Wild Software Schedules](https://image.aladin.co.kr/product/42/62/cover500/8979142412_1.gif)](http://aladin.kr/p/8F8EV) | 2025-02-15 to 2026-11-07 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1095) |
+| [![Rapid Development: Taming Wild Software Schedules](https://image.aladin.co.kr/product/42/62/cover500/8979142412_1.gif)](http://aladin.kr/p/8F8EV) | 2025-02-15 to 2026-11-07 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1095) | [![Reentry: SpaceX, Elon Musk, and the Reusable Rockets That Launched a Second Space Age](https://image.aladin.co.kr/product/39069/40/cover500/k392137852_1.jpg)](https://aladin.kr/p/USnBp) | 2026-07-26 to 2026-08-11 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1804) |
 | [![The Wealth Ladder](https://image.aladin.co.kr/product/38934/1/cover500/8925569574_1.jpg)](https://aladin.kr/p/QSSTQ) | 2026-05-22 to 2026-07-24 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1742) | [![Building Applications with AI Agents: Designing and Implementing Multiagent Systems](https://image.aladin.co.kr/product/38402/55/cover500/k122135182_1.jpg)](https://aladin.kr/p/vCwfX) | 2026-05-21 to 2026-07-22 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1741) |
 | [![Win the Inside Game: How to Move from Surviving to Thriving, and Free Yourself Up to Perform](https://image.aladin.co.kr/product/39291/58/cover500/k302138601_1.jpg)](https://aladin.kr/p/LSMVB) | 2026-06-29 to 2026-07-09 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1780) | [![Thanks for the feedback: The Science and Art of Receiving Feedback Well](https://image.aladin.co.kr/product/27279/29/cover500/8950986566_1.jpg)](http://aladin.kr/p/2PSJa) | 2025-07-02 to 2026-06-23 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1395) |
 | [![개발자 원칙 - 확장판, 테크 리더 9인이 말하는 더 나은 개발자로 살아가는 원칙과 철학](https://image.aladin.co.kr/product/34527/3/cover500/k112932855_1.jpg)](http://aladin.kr/p/kqgEC) | 2026-05-09 to 2026-06-13 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1720) | [![Co-Intelligence: Living and Working with AI](https://image.aladin.co.kr/product/35873/90/cover500/k762037781_1.jpg)](http://aladin.kr/p/Az0Sy) | 2026-05-12 to 2026-05-19 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1725) |

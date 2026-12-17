@@ -2,10 +2,11 @@
 
 Reviews the IT or any books slowly and steady.
 
-## Book list of 2026 (18 book)
+## Book list of 2026 (19 book)
 
 |Title|Duration|History|Title|Duration|History|
 |-----|--------|-------|-----|--------|-------|
+|  |  |  | [![Godot 4 Game Development Projects - Second Edition](https://image.aladin.co.kr/product/33578/87/cover500/k042939396_1.jpg)](http://aladin.kr/p/cqW2J) | 2024-07-23 to 2026-12-15 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/871) |
 | [![Rapid Development: Taming Wild Software Schedules](https://image.aladin.co.kr/product/42/62/cover500/8979142412_1.gif)](http://aladin.kr/p/8F8EV) | 2025-02-15 to 2026-11-07 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1095) | [![Reentry: SpaceX, Elon Musk, and the Reusable Rockets That Launched a Second Space Age](https://image.aladin.co.kr/product/39069/40/cover500/k392137852_1.jpg)](https://aladin.kr/p/USnBp) | 2026-07-26 to 2026-08-11 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1804) |
 | [![The Wealth Ladder](https://image.aladin.co.kr/product/38934/1/cover500/8925569574_1.jpg)](https://aladin.kr/p/QSSTQ) | 2026-05-22 to 2026-07-24 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1742) | [![Building Applications with AI Agents: Designing and Implementing Multiagent Systems](https://image.aladin.co.kr/product/38402/55/cover500/k122135182_1.jpg)](https://aladin.kr/p/vCwfX) | 2026-05-21 to 2026-07-22 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1741) |
 | [![Win the Inside Game: How to Move from Surviving to Thriving, and Free Yourself Up to Perform](https://image.aladin.co.kr/product/39291/58/cover500/k302138601_1.jpg)](https://aladin.kr/p/LSMVB) | 2026-06-29 to 2026-07-09 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1780) | [![Thanks for the feedback: The Science and Art of Receiving Feedback Well](https://image.aladin.co.kr/product/27279/29/cover500/8950986566_1.jpg)](http://aladin.kr/p/2PSJa) | 2025-07-02 to 2026-06-23 | [IssuesLink](https://github.com/jongfeel/BookReview/issues/1395) |
